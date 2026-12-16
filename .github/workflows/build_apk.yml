@@ -1,0 +1,33 @@
+name: Fabriquer APK Gratuit
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le code
+        uses: actions/checkout@v4
+
+      - name: Installer Flutter gratuitement
+        uses: subosito/flutter-action@v2
+        with:
+          channel: 'stable'
+
+      - name: Générer la configuration Android officielle
+        run: flutter create --platforms=android --org=bi.sangconnect .
+
+      - name: Télécharger les dépendances
+        run: flutter pub get
+
+      - name: Compiler l'APK Android
+        run: flutter build apk --release
+
+      - name: Rendre l'APK téléchargeable
+        uses: actions/upload-artifact@v4
+        with:
+          name: sang-connect-burundi-apk
+          path: build/app/outputs/flutter-apk/app-release.apk
