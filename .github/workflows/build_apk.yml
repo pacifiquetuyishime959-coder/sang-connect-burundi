@@ -18,7 +18,7 @@ jobs:
           channel: 'stable'
 
       - name: Générer la configuration Android officielle
-        run: flutter create --platforms=android --org=bi.sangconnect .
+        run: flutter create --platforms=android --org=bi.sangconnect --project-name=sang_connect_burundi .
 
       - name: Télécharger les dépendances
         run: flutter pub get
