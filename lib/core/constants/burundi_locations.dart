@@ -1,11 +1,20 @@
-class BurundiLocations {
-  static const Map<String, List<String>> provincesAndCommunes = {
-    'Bujumbura Mairie': ['Muha', 'Mukaza', 'Ntahangwa'],
-    'Gitega': ['Bugendana', 'Bukirasazi', 'Buraza', 'Giheta', 'Gishubi', 'Gitega', 'Itaba', 'Makebuko', 'Mutaho', 'Nyanrusange', 'Ryansoro'],
-    'Muramvya': ['Bukeye', 'Kiganda', 'Mbuye', 'Muramvya', 'Rutegama'],
-    'Ngozi': ['Busiga', 'Gashikanwa', 'Kiremba', 'Marangara', 'Mwumba', 'Ngozi', 'Nyamurenza', 'Ruhororo', 'Tangara'],
-    'Muyinga': ['Buhinyuza', 'Butihinda', 'Gashoho', 'Gasorwe', 'Giteranyi', 'Muyinga', 'Mwakiro'],
-    'Rumonge': ['Bugarama', 'Burambi', 'Buyengero', 'Muhuta', 'Rumonge'],
-    'Makamba': ['Kayogoro', 'Kibago', 'Mabanda', 'Makamba', 'Nyanza-Lac', 'Vugizo'],
-  };
-}
+const Map<String, List<String>> burundiProvinces = {
+  'Bujumbura Mairie': ['Muha', 'Mukaza', 'Ntahangwa'],
+  'Bujumbura Rural': ['Isale', 'Kabezi', 'Kanyosha', 'Mubimbi', 'Mugongomanga', 'Mukike', 'Mutambu', 'Mutimbuzi', 'Nyabiraba'],
+  'Gitega': ['Bugendana', 'Bukirasazi', 'Buraza', 'Giheta', 'Gishubi', 'Gitega', 'Itaba', 'Makebuko', 'Mutaho', 'Nyanrusange', 'Ryansoro'],
+  'Ngozi': ['Busiga', 'Gashikanwa', 'Kiremba', 'Marangara', 'Mwumba', 'Ngozi', 'Nyamurenza', 'Ruhororo', 'Tangara'],
+  'Muyinga': ['Buhinyuza', 'Butihinda', 'Gashoho', 'Gasorwe', 'Giteranyi', 'Muyinga', 'Mwakiro'],
+  'Kayanza': ['Butaganzwa', 'Gahombo', 'Gatara', 'Kabarore', 'Kayanza', 'Matongo', 'Muhanga', 'Muruta', 'Rango'],
+  'Kirundo': ['Bugabira', 'Busoni', 'Bwambarangwe', 'Gitobe', 'Kirundo', 'Ntega', 'Vumbi'],
+  'Rumonge': ['Bugarama', 'Burambi', 'Buyengero', 'Muhuta', 'Rumonge'],
+  'Makamba': ['Kayogoro', 'Kibago', 'Mabanda', 'Makamba', 'Nyanza-Lac', 'Vugizo'],
+  'Bururi': ['Bururi', 'Matana', 'Mugamba', 'Rutovu', 'Songa', 'Vyanda'],
+  'Muramvya': ['Bukeye', 'Kiganda', 'Mbuye', 'Muramvya', 'Rutegama'],
+  'Mwaro': ['Bisoro', 'Gisozi', 'Kayokwe', 'Ndava', 'Nyabihanga', 'Rusaka'],
+  'Cibitoke': ['Buganda', 'Bukinanyana', 'Mabayi', 'Mugina', 'Murwi', 'Rugombo'],
+  'Bubanza': ['Bubanza', 'Gihanga', 'Mpanda', 'Musigati', 'Rugazi'],
+  'Karusi': ['Bugenyuzi', 'Buhiga', 'Gihogazi', 'Gitaramuka', 'Mutumba', 'Nyabikere', 'Shombo'],
+  'Cankuzo': ['Cankuzo', 'Cendajuru', 'Gisagara', 'Kigamba', 'Mishiha'],
+  'Ruyigi': ['Butaganzwa', 'Butezi', 'Bweru', 'Gisuru', 'Kinyinya', 'Nyabitsinda', 'Ruyigi'],
+  'Rutana': ['Bukemba', 'Giharo', 'Gitanga', 'Mpinga-Kayove', 'Musongati', 'Rutana'],
+};
